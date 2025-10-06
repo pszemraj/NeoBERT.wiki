@@ -1,7 +1,11 @@
+# strange grad norm behavior
+
+And what to do about it.
 
 ![neobert-grad-neg](https://github.com/user-attachments/assets/5a3bd14f-432f-4b8e-9fcd-b22e762f20b2)
 
-
+> See full wandb report (has date filter to stay constant with the relevant runs) [here](https://api.wandb.ai/links/pszemraj/c3gpyjue)
+ 
 to revisit later
 
 ## gpt-5
