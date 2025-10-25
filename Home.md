@@ -5,6 +5,7 @@ overview, based on the code, for copy/pasting to LLMs. as of main on Sat Oct 25 
 
 ---
 
+```markdown
 # NeoBERT (pszemraj/NeoBERT) - What it is, why it exists, current status
 
 ## What it is
@@ -33,33 +34,6 @@ A refactored, experiment-friendly fork of **chandar-lab/NeoBERT**, a modern BERT
 * `tests/`: "tiny" configs + regression test runner
 * `docs/`: links to Training, Evaluation, Configuration, Export, Troubleshooting guides (README anchors)
   All of the above are discoverable directly from the repo's README. ([GitHub][1])
-
-## Quick start (copypasta)
-
-* Install:
-
-  ```bash
-  git clone https://github.com/pszemraj/NeoBERT.git
-  cd NeoBERT
-  pip install -e .[dev]   # add: pip install flash-attn --no-build-isolation  (optional)
-  ```
-* 5-minute smoke test:
-
-  ```bash
-  python scripts/pretraining/pretrain.py \
-      --config tests/configs/pretraining/test_tiny_pretrain.yaml
-  ```
-* Pretrain (example):
-
-  ```bash
-  python scripts/pretraining/pretrain.py --config configs/pretrain_neobert.yaml
-  ```
-* GLUE (example):
-
-  ```bash
-  python scripts/evaluation/run_glue.py --config configs/glue/{task}.yaml
-  python scripts/evaluation/summarize_glue.py <results_dir>
-  ```
 
 (Exact commands and pointers are listed in the README.) ([GitHub][1])
 
@@ -114,3 +88,4 @@ If I had to summarize in one line: **this repo is a clean, batteries-included Ne
 [4]: https://github.com/pszemraj/NeoBERT/issues "GitHub · Where software is built"
 [5]: https://github.com/chandar-lab/neobert?utm_source=chatgpt.com "chandar-lab/NeoBERT"
 [6]: https://arxiv.org/html/2502.19587v2?utm_source=chatgpt.com "NeoBERT: A Next-Generation BERT"
+```
